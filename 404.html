@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 — Page Not Found · Maxnova Creative</title>
+  <meta name="robots" content="noindex" />
+  <link rel="icon" href="images/maxnova-creative-nobackground.png" type="image/png" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <style>
+    .error-page {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--bg);
+      padding: 80px 24px;
+    }
+    .error-inner {
+      max-width: 680px;
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .error-left { text-align: left; }
+    .error-num {
+      font-family: 'Bangers', sans-serif;
+      font-size: clamp(6rem, 18vw, 12rem);
+      line-height: 0.9;
+      letter-spacing: 0.04em;
+      color: var(--pink);
+      display: block;
+      text-shadow: 8px 8px 0 var(--ink);
+    }
+    .error-title {
+      font-size: clamp(1.6rem, 4vw, 2.5rem);
+      letter-spacing: 0.03em;
+      color: var(--body-text);
+      margin-block: 16px 12px;
+      line-height: 1;
+    }
+    .error-sub {
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.7;
+      margin-bottom: 28px;
+    }
+    .error-links {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .error-right {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .error-panel {
+      padding: 40px 32px;
+      text-align: center;
+      background: var(--panel-bg);
+      border: var(--border);
+      box-shadow: var(--shadow-lg);
+    }
+    .error-burst {
+      display: block;
+      font-family: 'Bangers', sans-serif;
+      font-size: 1.1rem;
+      letter-spacing: 0.06em;
+      line-height: 1.2;
+      color: var(--ink);
+      margin-bottom: 20px;
+    }
+    .error-panel p {
+      font-size: 0.8rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    @media (max-width: 600px) {
+      .error-inner { grid-template-columns: 1fr; gap: 32px; text-align: center; }
+      .error-links { align-items: center; }
+    }
+  </style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <img src="images/maxnova-creative-nobackground.png" alt="Maxnova Creative" class="nav-logo-img">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="portfolio.html">Work</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <svg id="themeIcon" width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3a7 7 0 109.79 9.79z"/>
+        </svg>
+      </button>
+      <a href="contact.html" class="btn btn-primary">Start a Project</a>
+      <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<main class="error-page">
+  <div class="error-inner">
+
+    <div class="error-left">
+      <span class="error-num">404</span>
+      <h1 class="comic error-title">Page Not Found.</h1>
+      <p class="error-sub">Looks like this page doesn't exist — or it moved. No panic, head back to somewhere that does.</p>
+      <div class="error-links">
+        <a href="index.html" class="btn btn-primary">← Back to Home</a>
+        <a href="portfolio.html" class="btn btn-outline">See Our Work</a>
+        <a href="contact.html" class="btn btn-outline">Get in Touch</a>
+      </div>
+    </div>
+
+    <div class="error-right">
+      <div class="error-panel">
+        <div class="burst" style="width:120px;height:120px;margin:0 auto 20px;">
+          <span class="error-burst">THIS<br>PAGE<br>DOESN'T<br>EXIST!</span>
+        </div>
+        <p>But your next great project does —<br>let's build it together.</p>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<script src="js/main.js"></script>
+</body>
+</html>

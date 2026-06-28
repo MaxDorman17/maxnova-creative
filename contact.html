@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Maxnova Creative</title>
+  <meta name="description" content="Get in touch with Maxnova Creative — web design and graphic art studio based in Kirkcaldy, Scotland." />
+
+  <link rel="icon" href="images/maxnova-creative-nobackground.png" type="image/png" />
+
+  <meta property="og:title" content="Contact — Maxnova Creative" />
+  <meta property="og:description" content="Got a project in mind? Get in touch with Maxnova Creative — web design and graphic art studio based in Kirkcaldy, Scotland." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://design.maxnova.co.uk/contact.html" />
+  <meta property="og:image" content="https://design.maxnova.co.uk/images/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://design.maxnova.co.uk/contact.html" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/portfolio.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+
+<!-- ══ NAV ══════════════════════════════════════════════════ -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <img src="images/maxnova-creative-nobackground.png" alt="Maxnova Creative" class="nav-logo-img">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="portfolio.html">Work</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <svg id="themeIcon" width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3a7 7 0 109.79 9.79z"/>
+        </svg>
+      </button>
+      <a href="contact.html" class="btn btn-primary">Start a Project</a>
+      <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+<!-- ══ PAGE HERO ════════════════════════════════════════════ -->
+<header class="page-hero halftone">
+  <div class="container">
+    <div class="page-hero-inner">
+      <div class="page-hero-left reveal">
+        <span class="section-kicker">Get In Touch</span>
+        <h1 class="page-hero-title comic">Let's Make<br>Something.</h1>
+        <p class="page-hero-sub">Got a project in mind? Drop us a message and we'll get back to you quickly — usually the same day.</p>
+      </div>
+      <div class="page-hero-right reveal d2">
+        <div class="contact-details-panel panel">
+          <div class="contact-detail-row">
+            <span class="contact-detail-icon">✉</span>
+            <div>
+              <span class="contact-detail-label">Email</span>
+              <a href="mailto:maxd@ittechs.io" class="contact-detail-value">maxd@ittechs.io</a>
+            </div>
+          </div>
+          <div class="contact-detail-row">
+            <span class="contact-detail-icon">📍</span>
+            <div>
+              <span class="contact-detail-label">Based</span>
+              <span class="contact-detail-value">Kirkcaldy, Scotland, UK</span>
+            </div>
+          </div>
+          <div class="contact-detail-row">
+            <span class="contact-detail-icon">🌍</span>
+            <div>
+              <span class="contact-detail-label">Available</span>
+              <span class="contact-detail-value">UK &amp; Remote Projects</span>
+            </div>
+          </div>
+          <div class="contact-detail-row">
+            <span class="contact-detail-icon" style="color:var(--pink);">●</span>
+            <div>
+              <span class="contact-detail-label">Status</span>
+              <span class="contact-detail-value" style="color:var(--pink);font-weight:700;">Open for new projects</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ══ CONTACT FORM ══════════════════════════════════════════ -->
+<section class="contact-section">
+  <div class="container">
+    <div class="contact-grid">
+
+      <div class="contact-form-wrap reveal">
+        <h2 class="comic contact-form-title">Send a Message</h2>
+        <form class="contact-form panel" id="contactForm" novalidate>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name" class="form-label">Your Name <span class="req">*</span></label>
+              <input type="text" id="name" name="name" class="form-input" placeholder="Jane Smith" required />
+            </div>
+            <div class="form-group">
+              <label for="email" class="form-label">Email Address <span class="req">*</span></label>
+              <input type="email" id="email" name="email" class="form-input" placeholder="jane@business.com" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="company" class="form-label">Company / Business</label>
+            <input type="text" id="company" name="company" class="form-input" placeholder="Your Business Ltd" />
+          </div>
+
+          <div class="form-group">
+            <label for="service" class="form-label">What do you need? <span class="req">*</span></label>
+            <select id="service" name="service" class="form-input form-select" required>
+              <option value="" disabled selected>Select a service…</option>
+              <option value="web">Web Design &amp; Development</option>
+              <option value="brand">Brand Identity</option>
+              <option value="graphic">Graphic Design</option>
+              <option value="multiple">Multiple Services</option>
+              <option value="other">Something Else</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="budget" class="form-label">Rough Budget</label>
+            <select id="budget" name="budget" class="form-input form-select">
+              <option value="" disabled selected>Select a range…</option>
+              <option value="under500">Under £500</option>
+              <option value="500-1000">£500 – £1,000</option>
+              <option value="1000-2500">£1,000 – £2,500</option>
+              <option value="2500-5000">£2,500 – £5,000</option>
+              <option value="5000+">£5,000+</option>
+              <option value="unsure">Not sure yet</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message" class="form-label">Tell us about your project <span class="req">*</span></label>
+            <textarea id="message" name="message" class="form-input form-textarea" placeholder="Give us the details — what do you need, when do you need it, what's the goal?" required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary form-submit">
+            Send Message →
+          </button>
+
+          <div class="form-success" id="formSuccess" aria-live="polite">
+            <span>✦</span> Message sent! We'll get back to you shortly.
+          </div>
+
+        </form>
+      </div>
+
+      <div class="contact-faq reveal d2">
+        <h2 class="comic contact-form-title">FAQs</h2>
+        <div class="faq-list">
+          <details class="faq-item panel">
+            <summary class="faq-q comic">How long does a project take?</summary>
+            <p class="faq-a">Timelines vary by project. A single landing page can be done in 1–2 weeks. A full website rebrand typically takes 4–8 weeks. We'll give you a clear timeline before we start.</p>
+          </details>
+          <details class="faq-item panel">
+            <summary class="faq-q comic">Do you work with small businesses?</summary>
+            <p class="faq-a">Absolutely — most of our clients are small to medium businesses. We're flexible on scope and budget, so just get in touch and we'll find something that works.</p>
+          </details>
+          <details class="faq-item panel">
+            <summary class="faq-q comic">Do you offer ongoing support?</summary>
+            <p class="faq-a">Yes. We can handle updates, maintenance, and ongoing design work after launch. Ask us about a support package when you get in touch.</p>
+          </details>
+          <details class="faq-item panel">
+            <summary class="faq-q comic">Do you use templates?</summary>
+            <p class="faq-a">Never. Every project is built from scratch — no page builders, no WordPress templates, no shortcuts. You get something that's genuinely yours.</p>
+          </details>
+          <details class="faq-item panel">
+            <summary class="faq-q comic">Can you just do the design?</summary>
+            <p class="faq-a">Yes — if you have a developer already, we can handle design only and hand over assets ready to build. We're flexible.</p>
+          </details>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ══ FOOTER ════════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" style="margin-bottom:14px;display:inline-block;">
+          <img src="images/maxnova-creative-nobackground.png" alt="Maxnova Creative" class="nav-logo-img footer-logo">
+        </a>
+        <div class="footer-social">
+          <a href="#" class="social-link" aria-label="Instagram" target="_blank" rel="noopener">
+            <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener">
+            <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Behance" target="_blank" rel="noopener">
+            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M22 7h-7V5h7v2zm1.726 10c-.442 1.297-2.029 3-5.101 3-3.074 0-5.564-1.729-5.564-5.675 0-3.91 2.325-5.92 5.466-5.92 3.082 0 4.964 1.782 5.375 4.426.078.506.109 1.188.095 2.14H15.97c.13 1.2.421 1.866 1.316 1.866.603 0 1.013-.225 1.225-.795l3.215-.042zm-5.101-4.38c-.08-.773-.549-1.384-1.461-1.384-.944 0-1.467.546-1.596 1.384h3.057zM7.628 14H4.948v-1.5h2.68c.616 0 1.004.297 1.004.81 0 .527-.411.69-1.004.69zM4.948 9.5h2.365c.55 0 .921.247.921.736 0 .505-.388.71-.921.71H4.948V9.5zM0 19V5h5.44c2.647 0 4.392 1.162 4.392 3.307 0 1.234-.668 2.118-1.68 2.604C9.447 11.394 10 12.408 10 13.71 10 16.153 8.338 19 5.44 19H0z"/></svg>
+          </a>
+        </div>
+        <p>Web design &amp; graphic art studio based in Kirkcaldy, Scotland. Custom websites and brand identities — no templates, no shortcuts.</p>
+        <a href="contact.html" class="btn btn-primary" style="margin-top:16px;">Start a Project</a>
+      </div>
+      <div class="footer-col">
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="portfolio.html">Work</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="index.html#services">Web Design</a></li>
+          <li><a href="index.html#services">Brand Identity</a></li>
+          <li><a href="index.html#services">Graphic Design</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:maxd@ittechs.io">maxd@ittechs.io</a></li>
+          <li><a href="contact.html">Contact Form</a></li>
+          <li><a href="https://maxnova.co.uk" target="_blank" rel="noopener">Maxnova Group</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="yr"></span> Maxnova Creative. All rights reserved.</span>
+      <span>Part of the <a href="https://maxnova.co.uk">Maxnova</a> group</span>
+      <a href="mailto:maxd@ittechs.io">maxd@ittechs.io</a>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+<script src="js/main.js"></script>
+<script src="js/contact.js"></script>
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
